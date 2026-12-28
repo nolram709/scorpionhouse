@@ -1,0 +1,556 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.topo {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(17, 17, 17, 0.95);
+    border-bottom: 1px solid #2a2a2a;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-texto {
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #b08d57;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #b08d57;
+}
+
+/* BANNER PRINCIPAL (HERO) */
+.hero {
+    min-height: 92vh; /* Ocupa quase a tela inteira de altura */
+    background: linear-gradient(
+        to bottom,
+        rgba(10, 10, 10, 0.55) 0%,
+        rgba(10, 10, 10, 0.75) 60%,
+        rgba(17, 17, 17, 1) 100%
+    ), url('./capa.jpeg.jpg'); /* <-- COLOQUE O NOME DA SUA FOTO AQUI */
+    background-size: cover;      /* Preenche tudo sem esticar */
+    background-position: center; /* Centraliza a foto */
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 70px;
+}
+
+
+/* TÍTULO DO BANNER PRINCIPAL (25 ANOS DE ARTE) */
+.hero-conteudo h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 96px;
+    line-height: 0.95;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.btn-destaque {
+    display: inline-block;
+    background-color: #b08d57;
+    color: #111111;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-destaque:hover {
+    background-color: #25d366;
+    color: #111111;
+}
+
+/* SEÇÕES PADRÃO */
+.secao {
+    padding: 80px 5%;
+}
+
+.fundo-alternativo {
+    background-color: #181818;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    color: #b08d57;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #aaaaaa;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+/* SEÇÃO SOBRE O ARTISTA (FOTO LARGA ABAIXO) */
+.artista-editorial {
+    padding-top: 80px;
+    background-color: #0d0d0d;
+    color: #ffffff;
+}
+
+.artista-conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px 50px 20px;
+}
+
+.artista-tag {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #888888;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.artista-conteudo h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: left;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.artista-conteudo p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Linha de Números */
+.artista-numeros {
+    display: flex;
+    gap: 50px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #262626;
+}
+
+.numero-item strong {
+    display: block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.numero-item span {
+    display: block;
+    font-size: 13px;
+    color: #888888;
+    margin-top: 6px;
+}
+
+/* Foto preenchendo a seção de ponta a ponta */
+.artista-foto-larga {
+    width: 100%;
+    overflow: hidden;
+}
+
+.artista-foto-larga img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+/* SEÇÃO O ESTÚDIO */
+/* SEÇÃO O ESTÚDIO (FOTO GRANDE À ESQUERDA, TEXTO À DIREITA) */
+.studio-editorial {
+    padding: 80px 5%;
+}
+
+.studio-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 0.6fr; /* Foto maior à esquerda, texto à direita */
+    gap: 45px;
+    align-items: center;
+}
+
+.studio-foto-grande img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #2e2e2e;
+    display: block;
+}
+
+.studio-tag {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #888888;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.studio-conteudo h2 {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: clamp(48px, 5vw, 76px) !important;
+    line-height: 0.95 !important;
+    letter-spacing: 2px !important;
+    text-align: left !important;
+    color: #ffffff !important;
+    margin-bottom: 20px;
+}
+
+.studio-conteudo p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .studio-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .studio-foto-grande img {
+        height: 340px;
+    }
+}
+
+
+/* PORTFÓLIO (GALERIA) */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.foto-card img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #333;
+    transition: transform 0.3s;
+}
+
+.foto-card img:hover {
+    transform: scale(1.03);
+    border-color: #b08d57;
+}
+
+
+/* PROMOÇÕES */
+.cards-promo {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.promo-card {
+    background-color: #222222;
+    border: 1px solid #333;
+    padding: 30px;
+    border-radius: 8px;
+    width: 320px;
+    text-align: center;
+}
+
+.promo-card h3 {
+    color: #b08d57;
+    margin-bottom: 15px;
+}
+
+.preco {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #ffffff;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+/* CONTATO E ENDEREÇO */
+.info-contato {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.bloco-info {
+    max-width: 400px;
+}
+
+.bloco-info h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25d366;
+    color: #111111;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 20px 0;
+    transition: background-color 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+.link-instagram {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.link-instagram:hover {
+    color: #b08d57 
+;
+}
+/* MAPA DO GOOGLE MAPS */
+.mapa-container {
+    margin-top: 50px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333333;
+}
+
+.mapa-container iframe {
+    display: block;
+    filter: invert(90%) hue-rotate(180deg); /* Deixa o mapa em tema escuro elegante */
+}
+
+
+/* RODAPÉ */
+footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #222;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+/* ADAPTAÇÃO PARA CELULAR */
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 5%;
+    }
+    .logo-img {
+        width: 55px;
+        height: 55px;
+    }
+    .logo-texto {
+        font-size: 1.35rem;
+    }
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero {
+        margin-top: 110px;
+    }
+    .hero-conteudo h1 {
+        font-size: 56px;
+    }
+    .artista-conteudo h2 {
+        font-size: 42px;
+    }
+    .artista-numeros {
+        gap: 25px;
+    }
+    .artista-foto-larga img {
+        height: 350px;
+    }
+}
+/* SEÇÃO DE 3 VÍDEOS */
+.secao-video {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.galeria-videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.video-card {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333333;
+    background-color: #000000;
+    transition: border-color 0.3s ease;
+}
+
+.video-card:hover {
+    border-color: #b08d57;
+}
+
+.video-card video {
+    width: 100%;
+    height: 480px; /* Formato vertical (Reels). Se seus vídeos forem deitados, mude para 230px */
+    object-fit: cover;
+    display: block;
+}
+/* BOTÃO VOLTAR AO TOPO */
+.area-btn-topo {
+    width: 100%;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: -20px;
+}
+
+.btn-topo {
+    display: inline-block;
+    color: #b08d57 !important;
+    text-decoration: none !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 10px 24px;
+    border: 1px solid #b08d57;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-topo:hover {
+    background-color: #b08d57;
+    color: #111111 !important;
+}
+/* BOTÃO FLUTUANTE WHATSAPP */
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 72px;
+    height: 72px;
+    background-color: #1bc152;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-flutuante svg {
+    width: 42px;
+    height: 42px;
+}
+
+.whatsapp-flutuante:hover {
+    background-color: #17a847;
+    transform: scale(1.08);
+}
+
+@media (max-width: 768px) {
+    .whatsapp-flutuante {
+        bottom: 20px;
+        right: 20px;
+        width: 64px;
+        height: 64px;
+    }
+    .whatsapp-flutuante svg {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+
+
